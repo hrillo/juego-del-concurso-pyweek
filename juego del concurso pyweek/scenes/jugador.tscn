@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://gx22xwt1msum"]
+
+[ext_resource type="Script" uid="uid://kii6ehkyp0cl" path="res://scenes/jugador.gd" id="1_lhlt4"]
+[ext_resource type="Texture2D" uid="uid://rclad0y7ymlr" path="res://assets/sprites/Pegado 01:12:2026 a la(s) 10.29.20 p.m..png" id="2_gynwn"]
+[ext_resource type="Texture2D" uid="uid://u4rju6kh56xi" path="res://assets/sprites/Pegado 01:12:2026 a la(s) 10.28.42 p.m..png" id="3_xm55e"]
+[ext_resource type="Texture2D" uid="uid://0i3focgi3o2a" path="res://assets/sprites/Pegado 01:12:2026 a la(s) 10.29.05 p.m..png" id="4_qimqe"]
+[ext_resource type="Texture2D" uid="uid://fp64ov3w4mu2" path="res://assets/sprites/Pegado 01:12:2026 a la(s) 10.28.54 p.m..png" id="5_l5m57"]
+[ext_resource type="Texture2D" uid="uid://csmyqy456gm1y" path="res://assets/sprites/Pegado 01:12:2026 a la(s) 10.28.09 p.m..png" id="6_gynwn"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_lhlt4"]
+size = Vector2(52, 66)
+
+[node name="personaje 2D pricipal" type="CharacterBody2D" unique_id=140195826]
+motion_mode = 1
+script = ExtResource("1_lhlt4")
+tex_abajo = ExtResource("2_gynwn")
+tex_arriba = ExtResource("3_xm55e")
+tex_derecha = ExtResource("4_qimqe")
+tex_izquierda = ExtResource("5_l5m57")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1145387763]
+position = Vector2(-1.8857449, -0.7324245)
+scale = Vector2(0.4042182, 0.35444802)
+texture = ExtResource("6_gynwn")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=186556647]
+position = Vector2(1, -2)
+shape = SubResource("RectangleShape2D_lhlt4")
