@@ -3,10 +3,12 @@
 [ext_resource type="Script" uid="uid://ceqvd3ag5haql" path="res://scenes/zonapuzzle.gd" id="1_55awr"]
 [ext_resource type="Texture2D" uid="uid://ci4ts4wnuage7" path="res://assets/sprites/Gemini_Generated_Image_u808spu808spu808.jpeg" id="1_ew8r0"]
 [ext_resource type="PackedScene" uid="uid://gx22xwt1msum" path="res://scenes/jugador.tscn" id="2_55awr"]
-[ext_resource type="Texture2D" uid="uid://u4rju6kh56xi" path="res://assets/sprites/Pegado 01:12:2026 a la(s) 10.28.42 p.m..png" id="3_ttsaq"]
+[ext_resource type="Texture2D" uid="uid://u4rju6kh56xi" path="res://assets/sprites/Pegado 01_12_2026 a la(s) 10.28.42 p.m..png" id="3_ttsaq"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_wivl4"]
 size = Vector2(153, 139)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_na2q1"]
 
 [node name="Zonapuzzle" type="Node2D" unique_id=821470864]
 script = ExtResource("1_55awr")
@@ -23,7 +25,7 @@ position = Vector2(-3, -44)
 texture = ExtResource("3_ttsaq")
 
 [node name="CollisionShape2D" parent="personaje 2D pricipal" index="1" unique_id=186556647]
-position = Vector2(-3, -2)
+position = Vector2(-19, -466)
 
 [node name="Camera2D" type="Camera2D" parent="personaje 2D pricipal" unique_id=1303363858]
 position = Vector2(1, 0)
@@ -34,5 +36,10 @@ zoom = Vector2(0.8, 0.8)
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Puzzeltriger" unique_id=76547401]
 position = Vector2(286, -511.5)
 shape = SubResource("RectangleShape2D_wivl4")
+
+[node name="BarreraSalida" type="StaticBody2D" parent="." unique_id=1786782051]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BarreraSalida" unique_id=1882320639]
+shape = SubResource("RectangleShape2D_na2q1")
 
 [editable path="personaje 2D pricipal"]
