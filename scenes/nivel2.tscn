@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://b8irdjlriniw4"]
+
+[ext_resource type="Script" uid="uid://degbailp618md" path="res://scenes/nivel_2.gd" id="1_e1qfr"]
+[ext_resource type="PackedScene" uid="uid://gx22xwt1msum" path="res://scenes/jugador.tscn" id="2_bwt8q"]
+[ext_resource type="Texture2D" uid="uid://df524r68y48a" path="res://assets/sprites/nivel2.jpg" id="3_bwt8q"]
+
+[node name="Nivel2" type="Node2D" unique_id=57269980]
+script = ExtResource("1_e1qfr")
+
+[node name="personaje 2D pricipal" parent="." unique_id=140195826 instance=ExtResource("2_bwt8q")]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1065267323]
+z_index = -10
+position = Vector2(576, 324)
+texture = ExtResource("3_bwt8q")

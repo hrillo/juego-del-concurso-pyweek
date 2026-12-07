@@ -146,8 +146,8 @@ func _completar_puzzle() -> void:
 	contenedor_botones.visible = false
 	etiqueta_titulo.text = "El Supay: \"Tu corazón es limpio. Puedes pasar, minero.\""
 	await get_tree().create_timer(2.0).timeout
-	panel_dialogo.visible = false
-	_bloquear_movimiento_jugador(false)
+	get_tree().change_scene_to_file("res://scenes/nivel2.tscn")
+
 
 
 func _on_puzzletriger_body_entered(body: Node2D) -> void:
